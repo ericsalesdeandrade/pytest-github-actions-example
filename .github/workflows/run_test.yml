@@ -3,6 +3,7 @@ name: Run Unit Test via Pytest
 on:
   push:
   pull_request:
+  workflow_dispatch:
 
 permissions:
   contents: read

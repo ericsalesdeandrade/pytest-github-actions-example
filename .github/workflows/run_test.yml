@@ -28,7 +28,7 @@ jobs:
           if [ -f requirements.txt ]; then pip install -r requirements.txt; fi
       - name: Lint with Ruff
         run: |
-          pip install ruff
+          pip install --upgrade ruff
           ruff check --output-format=github --target-version=py310 .
       - name: Test with pytest
         run: |
